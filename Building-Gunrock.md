@@ -22,10 +22,11 @@ Gunrock current release has been tested on Linux Mint 15 (64-bit), Ubuntu 12.04,
   * You will need to download or clone ModernGPU and CUB, and place them to `gunrock/externals`.
   * Alternatively, you can clone gunrock recursively with `git clone --recursive https://github.com/gunrock/gunrock`
   * or if you already cloned gunrock, under `gunrock/` directory:
-    ```
-    git submodule init
-    git submodule update
-    ```
+    
+```
+git submodule init
+git submodule update
+```
 
 **Optional Dependencies:**
 * [METIS](http://glaros.dtc.umn.edu/gkhome/metis/metis/overview) is used as one possible partitioner to partition graphs for multi-gpu primitives implementations.
