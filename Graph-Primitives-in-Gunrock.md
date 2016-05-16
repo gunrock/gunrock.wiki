@@ -3,3 +3,5 @@ Here are some of the primitives that fit our programming model and on our road m
 [Weighted Label Propagation Algorithm (LPA)](https://github.com/gunrock/gunrock/wiki/Weighted-Label-Propagation-Algorithm)
 
 [A* Search Algorithm](https://github.com/gunrock/gunrock/wiki/A*-Search-Algorithm)
+
+[SpMSpV](https://github.com/gunrock/gunrock/wiki/Sparse-Matrix-Sparse-Vector-Multiplication)
