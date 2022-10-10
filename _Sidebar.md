@@ -2,7 +2,7 @@
 - [[Overview]]
 - [[Publications]]
 - [[Presentations]]
-- [Copyright and License](https://github.com/gunrock/gunrock/LICENSE)
+- [Copyright and License](https://github.com/gunrock/gunrock/tree/main/LICENSE)
 - [[Developers and Contributors]]
   - [Essentials](https://github.com/gunrock/essentials/graphs/contributors)
   - [Gunrock](https://github.com/gunrock/gunrock/graphs/contributors)
