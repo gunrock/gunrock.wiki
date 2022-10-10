@@ -1,4 +1,4 @@
-The following are a variety of operators we support within Gunrock (`gunrock/essentials`), and a short description explaining the intended use. You can find lots of examples of these operators being used to implement the [graph algorithms](https://github.com/gunrock/essentials/wiki/Graph-Algorithms) within the library's source code (see: [`essentials/include/gunrock/algorithms/`](https://github.com/gunrock/essentials/tree/master/include/gunrock/algorithms).)
+The following are a variety of operators we support within Gunrock (`gunrock/gunrock`), and a short description explaining the intended use. You can find lots of examples of these operators being used to implement the [graph algorithms](https://github.com/gunrock/essentials/wiki/Graph-Algorithms) within the library's source code (see: [`gunrock/include/gunrock/algorithms/`](https://github.com/gunrock/gunrock/tree/master/include/gunrock/algorithms).)
 
 ```cpp
 using namespace gunrock::operators;
@@ -14,7 +14,7 @@ using namespace gunrock::operators;
 | Uniquify        | `uniquify::`       | A uniquify operator takes in an input frontier and attempts to deduplicate it. If needed, we can achieve 100% deduplication if it is specified using sorting. | Single-Source Shortest Path | CUDA        |
 
 ## Operators supported in `gunrock/gunrock` (and not in `gunrock/essentials`)
-The following is a list of work to port over to `gunrock/essentials`.
+The following is a list of work to port over to `gunrock/essentials` (now merged to `gunrock/gunrock`).
 ```cpp
 using namespace gunrock::oprtr;
 ```

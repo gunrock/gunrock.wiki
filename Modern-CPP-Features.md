@@ -1,4 +1,4 @@
-Important to know the following modern C++ features when working with `gunrock/essentials`. Please familiarize yourself with these before looking at the [Programming API](https://github.com/gunrock/essentials/wiki/API).
+Important to know the following modern C++ features when working with `gunrock/gunrock`. Please familiarize yourself with these before looking at the [Programming API](https://github.com/gunrock/gunrock/wiki/API).
 
 ## [Lambda Expressions](https://en.cppreference.com/w/cpp/language/lambda) (since C++11)
 > Constructs a closure: an unnamed function object capable of capturing variables in scope.
@@ -15,7 +15,7 @@ auto sample_lambda = [=] __host__ __device__(int blah) -> bool {
 ## [Variadic Arguments](https://en.cppreference.com/w/cpp/language/variadic_arguments) (since C++11)
 > Allows a function to accept any number of extra arguments.
 > Indicated by a trailing `...` (other than one introducing a pack expansion) (since C++11) following the parameter-list of a function declaration.
-- Extensively used within the implementation of [`graph_t`](https://github.com/gunrock/essentials/blob/master/include/gunrock/graph/graph.hxx) class.
+- Extensively used within the implementation of [`graph_t`](https://github.com/gunrock/gunrock/blob/master/include/gunrock/graph/graph.hxx) class.
 
 ```cpp
 template <memory_space_t space,

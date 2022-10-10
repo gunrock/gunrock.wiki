@@ -5,7 +5,7 @@ This page covers the process of getting Essentials for Linux and how one may run
 - Supported GCC, G++ (also listed in Table 1. Native Linux Distribution Support).
 - [CUDA](https://developer.nvidia.com/cuda-toolkit) 11.2 or higher, the latest CUDA version is recommended.
 - [CMake](https://github.com/Kitware/CMake/) version 3.20.1 or higher.
-- [Thrust](https://github.com/NVIDIA/thrust), [CUB](https://github.com/NVIDIA/cub), [ModernGPU](https://github.com/moderngpu/moderngpu), and [CXXOpts](https://github.com/jarro2783/cxxopts) ([automatically downloaded using cmake](https://github.com/gunrock/essentials/tree/master/cmake)).
+- [Thrust](https://github.com/NVIDIA/thrust), [CUB](https://github.com/NVIDIA/cub), [ModernGPU](https://github.com/moderngpu/moderngpu), and [CXXOpts](https://github.com/jarro2783/cxxopts) ([automatically downloaded using cmake](https://github.com/gunrock/gunrock/tree/master/cmake)).
 
 ## Optional Dependencies
 - [GoogleTest](https://github.com/google/googletest) (automatically downloaded when using cmake with flag `-DESSENTIALS_BUILD_TESTS=ON`)
@@ -15,11 +15,11 @@ This page covers the process of getting Essentials for Linux and how one may run
 
 - Clone using `git`
 ```bash
-git clone https://github.com/gunrock/essentials.git
+git clone https://github.com/gunrock/gunrock.git
 ```
 - Download ZIP
 ```bash
-wget --no-check-certificate https://github.com/gunrock/essentials/archive/refs/heads/master.zip
+wget --no-check-certificate https://github.com/gunrock/gunrock/archive/refs/heads/master.zip
 unzip master.zip
 ```
 
@@ -27,7 +27,7 @@ unzip master.zip
 - Once you have the correct `cmake` version installed, which can be checked by `cmake --version`, follow the following steps:
 
 ```bash
-cd essentials
+cd gunrock
 mkdir build && cd build
 cmake [{-D <var>=<value>}...] ..
 ```

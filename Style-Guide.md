@@ -1,6 +1,6 @@
 ## TLDR;
 - Style conventions, [`snake_case`](https://en.wikipedia.org/wiki/Snake_case) not [`CamelCase`](https://en.wikipedia.org/wiki/Camel_case),
-- Clang-format, based on [`Chromium`](https://github.com/gunrock/essentials/blob/master/.clang-format),
+- Clang-format, based on [`Chromium`](https://github.com/gunrock/gunrock/blob/master/.clang-format),
 - Dogxygen for code commenting, use `/** ... */` for code blocks and `///` for in-line commenting,
 - Recommended IDE: **Visual Studio Code** with support for `clang-format` and Doxygen.
 - Optimize for the reader, not the writer.
@@ -24,7 +24,7 @@ Current code targets C++17, i.e., should not use C++2x features.
 > The true purpose of a header file is to share code amongst multiple source files. It is commonly used to separate declarations from implementations for better code management, but that is not a requirement. It is possible to write code that does not rely on header files, and it is possible to write code that is made up of just header files (the STL and Boost libraries are good examples of that). Remember, when the preprocessor encounters an `#include` statement, it replaces the statement with the contents of the file being referenced, then the compiler only sees the completed pre-processed code. (see [How can a C++ header file include implementation?](https://stackoverflow.com/a/14517957/5729690))
 
 ## `detail` namespace
-If the content of the file is not meant for inclusion and is for internal use only, consider using `namespace detail` and a folder `detail`, see [`graph/detail/build.hxx`](https://github.com/gunrock/essentials/blob/master/include/gunrock/graph/detail/build.hxx) for an example.
+If the content of the file is not meant for inclusion and is for internal use only, consider using `namespace detail` and a folder `detail`, see [`graph/detail/build.hxx`](https://github.com/gunrock/gunrock/blob/master/include/gunrock/graph/detail/build.hxx) for an example.
 
 ## Header-guard
 Use the following as header-guards instead of `#ifndef`:

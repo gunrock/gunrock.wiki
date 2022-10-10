@@ -1,7 +1,7 @@
-This file gives a summary of the code structure of gunrock/essentials. In the future, the structure may change a bit, but the following description should remain relevant to the individual modules. For the latest code structure, you can generate it yourself using the following commands:
+This file gives a summary of the code structure of gunrock/gunrock. In the future, the structure may change a bit, but the following description should remain relevant to the individual modules. For the latest code structure, you can generate it yourself using the following commands:
 ```bash
 sudo apt-get install tree
-tree /path/to/essentials
+tree /path/to/gunrock
 ```
 
 ***
