@@ -1,5 +1,5 @@
 ## What is _Gunrock_?
-Gunrock is a stable, powerful, and forward-looking substrate for GPU-based graph-centric research and development. Like many graph frameworks, it leverages a bulk-synchronous programming model* and targets iterative convergent graph computations. We believe that today Gunrock offers both the best performance on GPU graph analytics as well as the [widest range of primitives](https://github.com/gunrock/essentials/wiki/Graph-Algorithms).
+Gunrock is a stable, powerful, and forward-looking substrate for GPU-based graph-centric research and development. Like many graph frameworks, it leverages a bulk-synchronous programming model* and targets iterative convergent graph computations. We believe that today Gunrock offers both the best performance on GPU graph analytics as well as the [widest range of primitives](https://github.com/gunrock/gunrock/wiki/Graph-Algorithms).
 
 ## Who may use _Gunrock_?
 
@@ -20,7 +20,7 @@ Gunrock is a stable, powerful, and forward-looking substrate for GPU-based graph
 
     This programming model is a better fit for high-performance GPU implementations than traditional programming models adapted from CPUs. Specifically, traditional models like gather-apply-scatter (GAS) map to a suboptimal set of GPU kernels do a poor job of capturing producer-consumer locality. With Gunrock, we can easily integrate compute steps within the same kernels as traversal steps. As well, Gunrock's frontier-centric programming model is a better match for key optimizations such as push-pull direction-optimal search or priority queues, which have been a challenge to integrate into other GPU frameworks.
 
--   **Gunrock supports more primitives than any other programmable GPU+graph library.** We currently support a wide variety of graph primitives, including traversal-based (breadth-first search, single-source shortest path); node-ranking (HITS, SALSA, PageRank); and global (connected component, minimum spanning tree). Many more algorithms are supported with others under active development; see [Gunrock's graph algorithms](https://github.com/gunrock/essentials/wiki/Graph-Algorithms).
+-   **Gunrock supports more primitives than any other programmable GPU+graph library.** We currently support a wide variety of graph primitives, including traversal-based (breadth-first search, single-source shortest path); node-ranking (HITS, SALSA, PageRank); and global (connected component, minimum spanning tree). Many more algorithms are supported with others under active development; see [Gunrock's graph algorithms](https://github.com/gunrock/gunrock/wiki/Graph-Algorithms).
 
 -   **Gunrock's programming model scales to multiple GPUs with high performance while still using the same code as a single-GPU primitive.** Other frameworks require rewriting their primitives when moving from one to many GPUs. Gunrock's multi-GPU programming model uses single-node Gunrock code at its core so that single-GPU and multi-GPU operations can share the same codebase, and Gunrock's single- and multi-GPU performance is best-in-class.
 
