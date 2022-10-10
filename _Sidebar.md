@@ -2,7 +2,7 @@
 - [[Overview]]
 - [[Publications]]
 - [[Presentations]]
-- [Copyright and License](https://github.com/gunrock/gunrock/blob/master/LICENSE)
+- [Copyright and License](https://github.com/gunrock/gunrock/LICENSE)
 - [[Developers and Contributors]]
   - [Essentials](https://github.com/gunrock/essentials/graphs/contributors)
   - [Gunrock](https://github.com/gunrock/gunrock/graphs/contributors)
@@ -20,7 +20,7 @@
 
 ## Experimentals
 - [MGPU, Python, Docs](https://github.com/gunrock/gunrock/wiki/@bkj-Essentials-Related-Repos) (needs review)
-- [Boolmap Frontier](https://github.com/gunrock/gunrock/blob/master/include/gunrock/framework/frontier/experimental/boolmap_frontier.hxx)
+- [Boolmap Frontier](https://github.com/gunrock/gunrock/include/gunrock/framework/frontier/experimental/boolmap_frontier.hxx)
 - [Hypergraphs](https://github.com/owensgroup/hypergraphs) (private)
 
 ## Developers
@@ -70,7 +70,7 @@
 - [Variadic Inheritance](https://gist.github.com/neoblizz/254fc21a137346591f0b99e77b7469d2)
 - [Polymorphic-Virtual (Diamond) Inheritance](https://gist.github.com/neoblizz/a61709e78a51ab7be622298f5f6fa5b4)
 - [Need for custom copy constructor](https://gist.github.com/neoblizz/0a7dcebac76ab6c703d502b70e18a2e2)
-- [CUDA-enabled `std::shared_ptr`](https://github.com/gunrock/gunrock/blob/master/examples/experiments/shared_ptr.cu)
+- [CUDA-enabled `std::shared_ptr`](https://github.com/gunrock/gunrock/examples/experiments/shared_ptr.cu)
 
 ## Continuous integration (CI)
 - [Ubuntu`-latest`](https://github.com/gunrock/gunrock/actions/workflows/ubuntu.yml)
