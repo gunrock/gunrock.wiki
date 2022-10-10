@@ -41,7 +41,7 @@ auto G = graph::build::from_csr<memory_space_t::device, graph::view_t::csr>(
 ```
 
 ### Using the graph
-Graph class has many useful members, which you can access in the `__device__` code. Even if the graph is declared on [`memory::memory_space_t::device`](https://github.com/gunrock/gunrock/blob/master/include/gunrock/memory.hxx#L23-L34) constants members (like the number of vertices or edges within a graph) are also available in the `__host__` code. To see all the available APIs, see the [implementation](https://github.com/gunrock/gunrock/blob/master/include/gunrock/graph/graph.hxx).
+Graph class has many useful members, which you can access in the `__device__` code. Even if the graph is declared on [`memory::memory_space_t::device`](https://github.com/gunrock/gunrock/blob/main/include/gunrock/memory.hxx#L23-L34) constants members (like the number of vertices or edges within a graph) are also available in the `__host__` code. To see all the available APIs, see the [implementation](https://github.com/gunrock/gunrock/blob/main/include/gunrock/graph/graph.hxx).
 
 In your `__host__` code, you can do the following:
 ```cpp
@@ -73,10 +73,10 @@ thrust::device_vector<vertex_t> histogram(sizeof(vertex_t) * 8 + 1);
 graph::build_degree_histogram(G, histogram.data().get());
 ```
 
-See a more complete example of using graph APIs in [test_graph.cu](https://github.com/gunrock/gunrock/blob/master/unittests/graph/test_graph.cu) unit test.
+See a more complete example of using graph APIs in [test_graph.cu](https://github.com/gunrock/gunrock/blob/main/unittests/graph/test_graph.cu) unit test.
 
 ## Operator
-[As described briefly](https://github.com/gunrock/gunrock/wiki/Programming-Model), operators in Essentials are parallel primitives that perform operations on frontiers or graphs. We offer a range of operators, which are all found under `include/gunrock/framework/operators/`. All of these operators, their [configurations](https://github.com/gunrock/gunrock/blob/master/include/gunrock/framework/operators/configs.hxx), and related APIs are accessible using the following include and namespace:
+[As described briefly](https://github.com/gunrock/gunrock/wiki/Programming-Model), operators in Essentials are parallel primitives that perform operations on frontiers or graphs. We offer a range of operators, which are all found under `include/gunrock/framework/operators/`. All of these operators, their [configurations](https://github.com/gunrock/gunrock/blob/main/include/gunrock/framework/operators/configs.hxx), and related APIs are accessible using the following include and namespace:
 
 ```cpp
 #include <gunrock/framework/operators/operators.hxx>
@@ -84,7 +84,7 @@ using namespace operators;
 ```
 
 ### Some example APIs... (using `advance`)
-[Advance](https://github.com/gunrock/gunrock/blob/master/include/gunrock/framework/operators/advance/advance.hxx) is a traversal operator, which takes in an input frontier of vertices or edges, and generates an output frontier containing all of the neighboring vertices or edges. Advance can be called using a [beginner](https://github.com/gunrock/gunrock/blob/master/include/gunrock/framework/operators/advance/advance.hxx#L129-L198) API, which simplifies the interface, or an [expert](https://github.com/gunrock/gunrock/blob/master/include/gunrock/framework/operators/advance/advance.hxx#L29-L99) API allowing more control over the input and output parameters.
+[Advance](https://github.com/gunrock/gunrock/blob/main/include/gunrock/framework/operators/advance/advance.hxx) is a traversal operator, which takes in an input frontier of vertices or edges, and generates an output frontier containing all of the neighboring vertices or edges. Advance can be called using a [beginner](https://github.com/gunrock/gunrock/blob/main/include/gunrock/framework/operators/advance/advance.hxx#L129-L198) API, which simplifies the interface, or an [expert](https://github.com/gunrock/gunrock/blob/main/include/gunrock/framework/operators/advance/advance.hxx#L29-L99) API allowing more control over the input and output parameters.
 
 #### A simple call to advance.
 ```cpp
@@ -120,7 +120,7 @@ operators::advance::execute<operators::load_balance_t::block_mapped,
     G, E, sample_lambda, context);
 ```
 
-### Some example APIs... (using [`batch`](https://github.com/gunrock/gunrock/blob/master/include/gunrock/framework/operators/batch/batch.hxx#L25-L29))
+### Some example APIs... (using [`batch`](https://github.com/gunrock/gunrock/blob/main/include/gunrock/framework/operators/batch/batch.hxx#L25-L29))
 
 ```cpp
 auto f = [&](std::size_t job_idx) -> float {
@@ -150,7 +150,7 @@ frontier::frontier_t<
 ```
 
 ### Using a frontier
-APIs are available in [`gunrock/framework/frontier`](https://github.com/gunrock/gunrock/tree/master/include/gunrock/framework/frontier). We'll go through some common use cases:
+APIs are available in [`gunrock/framework/frontier`](https://github.com/gunrock/gunrock/tree/main/include/gunrock/framework/frontier). We'll go through some common use cases:
 ```cpp
 // get the number of elements in a frontier, for some underlying
 // views, this may require a stream.
@@ -167,7 +167,7 @@ my_frontier.set_element_at(my_vertex, 0); // set 0th position to my_vertex
 ```
 
 ### Resizing a frontier
-When represented as a vector frontier, [resizing](https://github.com/gunrock/gunrock/blob/master/include/gunrock/framework/frontier/vector_frontier.hxx#L212) a frontier could be a challenging task. For example, when advancing an input frontier, the output frontier may become really large, and you'd want it to be sized appropriately to handle all the neighboring vertices of the input frontier. However, resizing requires reallocating memory and moving the data over and is often an expensive task. Therefore, in gunrock, we utilize a `frontier_resizing_factor` property, which simply means when resizing to a certain size, multiply that size with the `frontier_resizing_factor` and allocate more memory than needed: `size * frontier_resizing_factor` (real capacity allocated). This is done to avoid reallocation as much as possible.
+When represented as a vector frontier, [resizing](https://github.com/gunrock/gunrock/blob/main/include/gunrock/framework/frontier/vector_frontier.hxx#L212) a frontier could be a challenging task. For example, when advancing an input frontier, the output frontier may become really large, and you'd want it to be sized appropriately to handle all the neighboring vertices of the input frontier. However, resizing requires reallocating memory and moving the data over and is often an expensive task. Therefore, in gunrock, we utilize a `frontier_resizing_factor` property, which simply means when resizing to a certain size, multiply that size with the `frontier_resizing_factor` and allocate more memory than needed: `size * frontier_resizing_factor` (real capacity allocated). This is done to avoid reallocation as much as possible.
 
 ## Problem and Enactor
-[How to write a new graph algorithm](https://github.com/gunrock/gunrock/wiki/How-to-write-a-new-graph-algorithm) provides a good introduction to the useful APIs for [`problem_t`](https://github.com/gunrock/gunrock/blob/master/include/gunrock/framework/problem.hxx) and [`enactor_t`](https://github.com/gunrock/gunrock/blob/master/include/gunrock/framework/enactor.hxx). The simplest explanation of the two is: `problem_t` is used to set up all of your data and `enactor_t` is used to implement your algorithm (and use the data set in `problem_t`). Two things to clarify: 1) the reason why these structs exist is to provide a clean way to hide a lot of gunrock's execution details, and maybe in the future add required multi-GPUs pathways without needing to change the algorithm at the user level, and 2) from an application/algorithm's perspective, the user simply needs to inherit gunrock's `enactor_t` and `problem_t` and start taking advantage of it.
+[How to write a new graph algorithm](https://github.com/gunrock/gunrock/wiki/How-to-write-a-new-graph-algorithm) provides a good introduction to the useful APIs for [`problem_t`](https://github.com/gunrock/gunrock/blob/main/include/gunrock/framework/problem.hxx) and [`enactor_t`](https://github.com/gunrock/gunrock/blob/main/include/gunrock/framework/enactor.hxx). The simplest explanation of the two is: `problem_t` is used to set up all of your data and `enactor_t` is used to implement your algorithm (and use the data set in `problem_t`). Two things to clarify: 1) the reason why these structs exist is to provide a clean way to hide a lot of gunrock's execution details, and maybe in the future add required multi-GPUs pathways without needing to change the algorithm at the user level, and 2) from an application/algorithm's perspective, the user simply needs to inherit gunrock's `enactor_t` and `problem_t` and start taking advantage of it.
