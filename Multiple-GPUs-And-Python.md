@@ -1,13 +1,15 @@
+# Multiple GPUs and Python
+
 Partial list of projects that [@bkj](https://github.com/bkj/) worked on from Nov 2020 - May 2021.  
 
 If you have any questions about these projects, please open an issue tagging [@bkj](https://github.com/bkj/).
 
-# Documentation
+## Documentation
 
 + [essentials_guides](https://github.com/bkj/essentials_guides)
     - Markdown guides to getting started w/ essentials
 
-# Applications
+## Applications
 
 + [mgpu_sssp](https://github.com/bkj/mgpu_sssp) - MultiGPU SSSP implementation, using thrust + NCCL.  Equivalent to VN HIVE workload.
 + [cuda_ppr](https://github.com/bkj/cuda_ppr) - CUDA PPR (Parallel PageRank Nibble) implementation, using `thrust`
@@ -18,20 +20,20 @@ If you have any questions about these projects, please open an issue tagging [@b
 + [graphblas_proj](https://github.com/owensgroup/graphblas_proj)
     - branch:dev/mgpu2 -- MGPU implementation of `graph_projections` HIVE workload
 
-# Python bindings
+## Python bindings
 
 + [python_essentials](https://github.com/bkj/python_essentials) - Python wrappers for `essentials` using `pybind11` and `pytorch`
     - Works, but may be difficult to install given version (in)compatabilities between `pytorch`, `cudnn`, and `cuda` versions
 
 
-# Scratch
+## Scratch
 
 + [bkj/essentials](https://github.com/bkj/essentials) - workspace for all of my `essentials` experiments
     - I think most everything interesting here has been merged to `gunrock/essentials`
 + [mgpu_test](https://github.com/bkj/mgpu_test)
     - Scratch repository for experiments w/ MGPU filters in `thrust`
 
-# Unstable
+## Unstable
 
 - https://github.com/cfld/cugraph
     - Fork of `cugraph` showing how to bind to `essentials` APIs
