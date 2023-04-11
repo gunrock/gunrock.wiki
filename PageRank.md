@@ -242,7 +242,7 @@ Also note that my C++ version is not "highly optimized", and it's virtually guar
 
 ## gunrock/essentials
 
-[`essentials`](link) is a from-scratch re-implementation of the high-performance [`gunrock`](link) library, targeting:
+[`essentials`](https://github.com/gunrock/essentials) is a from-scratch re-implementation of the high-performance [`gunrock`](https://github.com/gunrock/gunrock) library, targeting:
   - simplified application programming
   - simplified library modification
 

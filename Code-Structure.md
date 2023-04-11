@@ -8,7 +8,7 @@ tree /path/to/gunrock
 
 ***
 
-### Basic docs and license.
+## Basic docs and license.
 ```
 .
 ├── README.md
@@ -16,19 +16,19 @@ tree /path/to/gunrock
 ├── doxygen
 ```
 
-### `cmake` modules and main file.
+## `cmake` modules and main file.
 ```
 ├── CMakeLists.txt
 ├── cmake
 ```
 
-### Provided datasets to play around with.
+## Provided datasets to play around with.
 ```
 ├── datasets
 │   └── toy.mtx
 ```
 
-### Examples/Test drivers for algorithms.
+## Examples/Test drivers for algorithms.
 ```
 ├── examples
 │   ├── CMakeLists.txt
@@ -43,18 +43,18 @@ tree /path/to/gunrock
 │       └── sssp_cpu.hxx
 ```
 
-### Directory for where externals get compiled.
+## Directory for where externals get compiled.
 ```
 ├── externals
 ```
 
-### Gunrock implementation files are found in `include`.
+## Gunrock implementation files are found in `include`.
 ```
 ├── include
 │   └── gunrock
 ```
 
-### Algorithms implemented are found in `algorithms`.
+## Algorithms implemented are found in `algorithms`.
 ```
 │       ├── algorithms
 │       │   ├── algorithms.hxx
@@ -63,14 +63,14 @@ tree /path/to/gunrock
 │       │   ├── color.hxx
 ```
 
-### Experimental algorithms/features.
+## Experimental algorithms/features.
 ```
 │       │   ├── experimental
 │       │   │   └── async
 │       │   │       └── bfs.hxx
 ```
 
-### ... algorithms continued.
+## ... algorithms continued.
 ```
 │       │   ├── generate
 │       │   ├── geo.hxx
@@ -84,7 +84,7 @@ tree /path/to/gunrock
 │       │   └── sssp.hxx
 ```
 
-### Useful container implementations/wrappers, such as `vector_t`.
+## Useful container implementations/wrappers, such as `vector_t`.
 ```
 │       ├── container
 │       │   ├── array.hxx
@@ -92,7 +92,7 @@ tree /path/to/gunrock
 │       │   └── vector.hxx
 ```
 
-### CUDA support, from atomics to barriers. 
+## CUDA support, from atomics to barriers. 
 The most important file is `context.hxx`, which implements a hardware context that gets used everywhere in the library.
 ```
 │       ├── cuda
@@ -109,7 +109,7 @@ The most important file is `context.hxx`, which implements a hardware context th
 │       │   └── stream_management.hxx
 ```
 
-### Matrix formats, not exactly complete containers, but if you're looking for a quick sparse-matrices formats.
+## Matrix formats, not exactly complete containers, but if you're looking for a quick sparse-matrices formats.
 ```
 │       ├── formats
 │       │   ├── coo.hxx
@@ -118,7 +118,7 @@ The most important file is `context.hxx`, which implements a hardware context th
 │       │   └── formats.hxx
 ```
 
-### Framework of gunrock (includes `enactor`, `problem`, `frontier` and all of the `operators`).
+## Framework of gunrock (includes `enactor`, `problem`, `frontier` and all of the `operators`).
 These files are intended to be well documented, so, if you have any questions about the APIs, this is the place to check!
 ```
 │       ├── framework
@@ -137,7 +137,7 @@ These files are intended to be well documented, so, if you have any questions ab
 │       │   └── experimental
 ```
 
-### Graph data structure for Gunrock. Contains multiple "views".
+## Graph data structure for Gunrock. Contains multiple "views".
 Views such as `coo`, `csr`, `csc`, allow you to view the `graph_t` struct as one or more of those formats. Note that some internal implementation may require a certain view, and would not compile if the application doesn't support it and is using incompatible APIs.
 ```
 │       ├── graph
@@ -152,25 +152,25 @@ Views such as `coo`, `csr`, `csc`, allow you to view the `graph_t` struct as one
 │       │   └── vertex_pair.hxx
 ```
 
-### All the input-output handling goes here, so far, we only support matrix market format.
+## All the input-output handling goes here, so far, we only support matrix market format.
 ```
 │       ├── io
 │       │   └── matrix_market.hxx
 ```
 
-### Useful gunrock utilities.
+## Useful gunrock utilities.
 ```
 │       ├── util
 ```
 
-### Error handling and memory managers.
+## Error handling and memory managers.
 ```
 │       ├── error.hxx
 │       ├── memory.hxx
 │       └── virtual_memory.hxx
 ```
 
-### Contains all the unit tests.
+## Contains all the unit tests.
 ```
 └── unittests
 ```
