@@ -1,3 +1,5 @@
+# Gunrock Operators
+
 The following are a variety of operators we support within Gunrock (`gunrock/gunrock`), and a short description explaining the intended use. You can find lots of examples of these operators being used to implement the [graph algorithms](https://github.com/gunrock/gunrock/wiki/Graph-Algorithms) within the library's source code (see: [`gunrock/include/gunrock/algorithms/`](https://github.com/gunrock/gunrock/tree/master/include/gunrock/algorithms).)
 
 ```cpp

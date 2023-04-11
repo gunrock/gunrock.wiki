@@ -1,3 +1,5 @@
+# Gunrock for Linux
+
 This page covers the process of getting Essentials for Linux and how one may run the provided examples. We do not provide a compiled binary of Essentials/Gunrock for any environment.
 
 ## Minimum Requirements

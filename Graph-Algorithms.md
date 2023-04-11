@@ -1,3 +1,5 @@
+# Gunrock Algorithms
+
 The following is are a wide variety of graph primitives, including traversal-based (Breadth-First Search, Single-Source Shortest Path); node-ranking (Hyperlink-Induced Topic Search, PageRank); and global (Connected Component, Minimum Spanning Tree) implemented within Gunrock.
 
 The "File" column in the table below shows, which within these applications' implementations are (e.g. `sssp.hxx`). The version number in the "Gunrock" and "Essentials" columns show which API abstraction of gunrock supports the respective application. If you are interested in helping us port an application in the older abstraction ("Gunrock") to a newer, much cleaner abstraction ("Essentials"), please see our [How to write a new graph algorithm guide](https://github.com/gunrock/gunrock/wiki/How-to-write-a-new-graph-algorithm)).

@@ -1,3 +1,4 @@
+# Style Guide
 ## TLDR;
 - Style conventions, [`snake_case`](https://en.wikipedia.org/wiki/Snake_case) not [`CamelCase`](https://en.wikipedia.org/wiki/Camel_case),
 - Clang-format, based on [`Chromium`](https://github.com/gunrock/gunrock/blob/main/.clang-format),

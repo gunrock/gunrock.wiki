@@ -1,3 +1,5 @@
+# Programming Model
+
 This page describes the programming model we use in Gunrock.
 
 Gunrock targets graph computations that are generally expressed as "iterative convergent processes". By "iterative," we mean operations that may require running a series of steps repeatedly; by "convergent," we mean that these iterations allow us to approach the correct answer and terminate when that answer is reached. Many graph-computation programming models target a similar goal.

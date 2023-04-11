@@ -1,3 +1,5 @@
+# How to write a new graph algorithm
+
 * Author: [@bkj](https://github.com/bkj)
 * Original Repository: [bkj/essentials_guide](https://github.com/bkj/essentials_guides)
 
