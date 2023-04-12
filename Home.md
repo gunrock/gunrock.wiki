@@ -1,7 +1,7 @@
 # Gunrock: GPU Graph Analytics
 [![Ubuntu](https://github.com/gunrock/gunrock/actions/workflows/ubuntu.yml/badge.svg)](https://github.com/gunrock/gunrock/actions/workflows/ubuntu.yml) [![Windows](https://github.com/gunrock/gunrock/actions/workflows/windows.yml/badge.svg)](https://github.com/gunrock/gunrock/actions/workflows/windows.yml) [![Code Quality](https://github.com/gunrock/gunrock/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/gunrock/gunrock/actions/workflows/codeql-analysis.yml) [![Documentation](https://github.com/gunrock/gunrock/actions/workflows/pages.yml/badge.svg)](https://github.com/gunrock/gunrock/actions/workflows/pages.yml)
 
-| [**Examples**](https://github.com/gunrock/gunrock/tree/main/examples/algorithms) | [**Project Template**](https://github.com/gunrock/template) | [**Documentation**](https://github.com/gunrock/gunrock/wiki) | [**GitHub Actions**](https://github.com/gunrock/gunrock/actions) |
+| [**Examples**](https://github.com/gunrock/gunrock/tree/main/examples/algorithms) | [**Project Template**](https://github.com/gunrock/template) | [**Documentation**](https://gunrock.github.io/gunrock/) | [**GitHub Actions**](https://github.com/gunrock/gunrock/actions) |
 |--------------|----------------------|-------------------|-------------------|
 
 **Gunrock**[<sup>[1]</sup>](#footnotes) is a CUDA library for graph-processing designed specifically for the GPU. It uses a **high-level**, **bulk-synchronous/asynchronous**, **data-centric abstraction** focused on operations on vertex or edge frontiers. Gunrock achieves a balance between performance and expressiveness by coupling high-performance GPU computing primitives and optimization strategies, particularly in the area of fine-grained load balancing, with a high-level programming model that allows programmers to quickly develop new graph primitives that scale from one to many GPUs on a node with small code size and minimal GPU programming knowledge.
@@ -29,7 +29,7 @@ bin/sssp ../datasets/chesapeake/chesapeake.mtx
 ```
 
 ## Implementing Graph Algorithms
-For a detailed explanation, please see the full [documentation](https://github.com/gunrock/gunrock/wiki/How-to-write-a-new-graph-algorithm). The following example shows simple APIs using Gunrock's data-centric, bulk-synchronous programming model, we implement Breadth-First Search on GPUs. This example skips the setup phase of creating a `problem_t` and `enactor_t` struct and jumps straight into the actual algorithm.
+For a detailed explanation, please see the full [documentation](https://gunrock.github.io/gunrock/gunrock.wiki/How-to-write-a-new-graph-algorithm). The following example shows simple APIs using Gunrock's data-centric, bulk-synchronous programming model, we implement Breadth-First Search on GPUs. This example skips the setup phase of creating a `problem_t` and `enactor_t` struct and jumps straight into the actual algorithm.
 
 We first prepare our frontier with the initial source vertex to begin
 push-based BFS traversal. A simple `f->push_back(source)` places
@@ -74,7 +74,7 @@ void loop(gcuda::multi_context_t& context) override {
     G, E, search, context);
 }
 ```
-[include/gunrock/algorithms/bfs.hxx](include/gunrock/algorithms/bfs.hxx)
+[include/gunrock/algorithms/bfs.hxx](https://github.com/gunrock/gunrock/blob/main/include/gunrock/algorithms/bfs.hxx)
 
 ## How to Cite Gunrock & Essentials
 Thank you for citing our work.
