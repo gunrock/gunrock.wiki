@@ -9,7 +9,7 @@ tree /path/to/gunrock
 ***
 
 ## Basic docs and license.
-```
+```bash
 .
 ├── README.md
 ├── LICENSE
@@ -17,19 +17,19 @@ tree /path/to/gunrock
 ```
 
 ## `cmake` modules and main file.
-```
+```bash
 ├── CMakeLists.txt
 ├── cmake
 ```
 
 ## Provided datasets to play around with.
-```
+```bash
 ├── datasets
 │   └── toy.mtx
 ```
 
 ## Examples/Test drivers for algorithms.
-```
+```bash
 ├── examples
 │   ├── CMakeLists.txt
 │   ├── bfs
@@ -44,18 +44,18 @@ tree /path/to/gunrock
 ```
 
 ## Directory for where externals get compiled.
-```
+```bash
 ├── externals
 ```
 
 ## Gunrock implementation files are found in `include`.
-```
+```bash
 ├── include
 │   └── gunrock
 ```
 
 ## Algorithms implemented are found in `algorithms`.
-```
+```bash
 │       ├── algorithms
 │       │   ├── algorithms.hxx
 │       │   ├── bc.hxx
@@ -64,14 +64,14 @@ tree /path/to/gunrock
 ```
 
 ## Experimental algorithms/features.
-```
+```bash
 │       │   ├── experimental
 │       │   │   └── async
 │       │   │       └── bfs.hxx
 ```
 
 ## ... algorithms continued.
-```
+```bash
 │       │   ├── generate
 │       │   ├── geo.hxx
 │       │   ├── hits.hxx
@@ -85,7 +85,7 @@ tree /path/to/gunrock
 ```
 
 ## Useful container implementations/wrappers, such as `vector_t`.
-```
+```bash
 │       ├── container
 │       │   ├── array.hxx
 │       │   ├── queue.hxx
@@ -94,7 +94,7 @@ tree /path/to/gunrock
 
 ## CUDA support, from atomics to barriers. 
 The most important file is `context.hxx`, which implements a hardware context that gets used everywhere in the library.
-```
+```bash
 │       ├── cuda
 │       │   ├── atomic_functions.hxx
 │       │   ├── context.hxx
@@ -110,7 +110,7 @@ The most important file is `context.hxx`, which implements a hardware context th
 ```
 
 ## Matrix formats, not exactly complete containers, but if you're looking for a quick sparse-matrices formats.
-```
+```bash
 │       ├── formats
 │       │   ├── coo.hxx
 │       │   ├── csc.hxx
@@ -120,7 +120,7 @@ The most important file is `context.hxx`, which implements a hardware context th
 
 ## Framework of gunrock (includes `enactor`, `problem`, `frontier` and all of the `operators`).
 These files are intended to be well documented, so, if you have any questions about the APIs, this is the place to check!
-```
+```bash
 │       ├── framework
 │       │   ├── framework.hxx
 │       │   ├── enactor.hxx
@@ -139,7 +139,7 @@ These files are intended to be well documented, so, if you have any questions ab
 
 ## Graph data structure for Gunrock. Contains multiple "views".
 Views such as `coo`, `csr`, `csc`, allow you to view the `graph_t` struct as one or more of those formats. Note that some internal implementation may require a certain view, and would not compile if the application doesn't support it and is using incompatible APIs.
-```
+```bash
 │       ├── graph
 │       │   ├── build.hxx
 │       │   ├── conversions
@@ -153,24 +153,24 @@ Views such as `coo`, `csr`, `csc`, allow you to view the `graph_t` struct as one
 ```
 
 ## All the input-output handling goes here, so far, we only support matrix market format.
-```
+```bash
 │       ├── io
 │       │   └── matrix_market.hxx
 ```
 
 ## Useful gunrock utilities.
-```
+```bash
 │       ├── util
 ```
 
 ## Error handling and memory managers.
-```
+```bash
 │       ├── error.hxx
 │       ├── memory.hxx
 │       └── virtual_memory.hxx
 ```
 
 ## Contains all the unit tests.
-```
+```bash
 └── unittests
 ```

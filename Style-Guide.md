@@ -6,8 +6,9 @@
 - Recommended IDE: **Visual Studio Code** with support for `clang-format` and Doxygen.
 - Optimize for the reader, not the writer.
 
-##### 🍍 Recommend reading ["Goals of the Style Guide"](https://google.github.io/styleguide/cppguide.html#Goals) by Google.
-# Naming Conventions
+> 🍍 Recommend reading ["Goals of the Style Guide"](https://google.github.io/styleguide/cppguide.html#Goals) by Google.
+
+## Naming Conventions
 - Use [`snake_case`](https://en.wikipedia.org/wiki/Snake_case) everywhere.
 - Use complete names for functions, classes, structs, namespaces, etc. For example, `get_number_of_neighbors()` instead of `get_num_neib()` or `get_num_neigbors()`.
 
