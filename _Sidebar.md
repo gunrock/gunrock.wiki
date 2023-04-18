@@ -7,6 +7,7 @@
   - [Essentials](https://github.com/gunrock/essentials/graphs/contributors)
   - [Gunrock](https://github.com/gunrock/gunrock/graphs/contributors)
 - [[Frequently Asked Questions]]
+- [[Acknowledgments]]
 
 ## Getting Started
 - [[Programming Model]]
