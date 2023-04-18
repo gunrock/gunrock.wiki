@@ -10,11 +10,11 @@
 
 | Branch    | Purpose                                                                                                                            | Stability     |
 |-----------|------------------------------------------------------------------------------------------------------------------------------------|----------------|
-| `main`    | Default branch, ported from https://github.com/gunrock/essentials, serves as the official release branch.  | ![Active     ](https://img.shields.io/badge/v2-active-green) |
-| `develop` | Development feature branch, ported from https://github.com/gunrock/essentials.                             | ![Active     ](https://img.shields.io/badge/v2-active-green) |
-| `hip-develop` | Development feature branch with a working ROCm HIP port, ported from https://github.com/gunrock/essentials. | ![Active     ](https://img.shields.io/badge/v2-active-green) |
-| `master`  | Previous release branch for https://github.com/gunrock/gunrock version `1.x.x` interface, preserves all commit history.                             | ![deprecated](https://img.shields.io/badge/v1-deprecated-red) |
-| `dev`     | Previous development branch for https://github.com/gunrock/gunrock. All changes now merged in `master`.                                             | ![deprecated](https://img.shields.io/badge/v1-deprecated-red) |
+| `main`    | Default branch, ported from https://github.com/gunrock/essentials, serves as the official release branch.  | ![Active     ](https://img.shields.io/badge/v2.x.x-active-green) |
+| `develop` | Development feature branch, ported from https://github.com/gunrock/essentials.                             | ![Active     ](https://img.shields.io/badge/v2.x.x-active-green) |
+| `hip-develop` | Development feature branch with a working ROCm HIP port, ported from https://github.com/gunrock/essentials. | ![Active     ](https://img.shields.io/badge/v2.x.x-active-green) |
+| `master`  | Previous release branch for https://github.com/gunrock/gunrock version `1.x.x` interface, preserves all commit history.                             | ![deprecated](https://img.shields.io/badge/v1.x.x-deprecated-red) |
+| `dev`     | Previous development branch for https://github.com/gunrock/gunrock. All changes now merged in `master`.                                             | ![deprecated](https://img.shields.io/badge/v1.x.x-deprecated-red) |
 
 ## Quick Start Guide
 Before building Gunrock make sure you have **CUDA Toolkit**[<sup>[2]</sup>](#footnotes) installed on your system. Other external dependencies such as `NVIDIA/thrust`, `NVIDIA/cub`, etc. are automatically fetched using `cmake`.
