@@ -6,7 +6,7 @@
 
 **Gunrock**[<sup>[1]</sup>](#footnotes) is a CUDA library for graph-processing designed specifically for the GPU. It uses a **high-level**, **bulk-synchronous/asynchronous**, **data-centric abstraction** focused on operations on vertex or edge frontiers. Gunrock achieves a balance between performance and expressiveness by coupling high-performance GPU computing primitives and optimization strategies, particularly in the area of fine-grained load balancing, with a high-level programming model that allows programmers to quickly develop new graph primitives that scale from one to many GPUs on a node with small code size and minimal GPU programming knowledge.
 
-## Stability Summary
+## Stability Summary & Analytics
 
 | Branch    | Purpose                                                                                                                            | Stability     |
 |-----------|------------------------------------------------------------------------------------------------------------------------------------|----------------|
@@ -15,6 +15,8 @@
 | `hip-develop` | Development feature branch with a working ROCm HIP port, ported from [gunrock/essentials](https://github.com/gunrock/essentials). | ![Active     ](https://img.shields.io/badge/v2.x.x-active-green) |
 | `master`  | Previous release branch for [gunrock/gunrock](https://github.com/gunrock/gunrock) version `1.x.x` interface, preserves all commit history.                             | ![deprecated](https://img.shields.io/badge/v1.x.x-deprecated-red) |
 | `dev`     | Previous development branch for [gunrock/gunrock](https://github.com/gunrock/gunrock). All changes now merged in `master`.                                             | ![deprecated](https://img.shields.io/badge/v1.x.x-deprecated-red) |
+
+![Analytics](https://repobeats.axiom.co/api/embed/1cc2f7623c0656fce9fde0249673cc173495a346.svg "Repobeats analytics image")
 
 ## Quick Start Guide
 Before building Gunrock make sure you have **CUDA Toolkit**[<sup>[2]</sup>](#footnotes) installed on your system. Other external dependencies such as `NVIDIA/thrust`, `NVIDIA/cub`, etc. are automatically fetched using `cmake`.
