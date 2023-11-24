@@ -5,7 +5,7 @@ Graph Algorithms
 
 .. doxygenfunction:: gunrock::bfs::run
 
-.. doxygenfunction:: gunrock::bc::run(graph_t& G, bool collect_metrics, typename graph_t::weight_type* bc_values, int* edges_visited, int* search_depth)
+.. doxygenfunction:: gunrock::bc::run(graph_t &G, typename graph_t::weight_type *bc_values)
 
 .. doxygenfunction:: gunrock::color::run
 
