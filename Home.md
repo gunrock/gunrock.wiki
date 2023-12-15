@@ -16,8 +16,6 @@
 | `master`  | Previous release branch for [gunrock/gunrock](https://github.com/gunrock/gunrock) version `1.x.x` interface, preserves all commit history.                             | ![deprecated](https://img.shields.io/badge/v1.x.x-deprecated-red) |
 | `dev`     | Previous development branch for [gunrock/gunrock](https://github.com/gunrock/gunrock). All changes now merged in `master`.                                             | ![deprecated](https://img.shields.io/badge/v1.x.x-deprecated-red) |
 
-![Analytics](https://repobeats.axiom.co/api/embed/1cc2f7623c0656fce9fde0249673cc173495a346.svg "Repobeats analytics image")
-
 ## Quick Start Guide
 Before building Gunrock make sure you have **CUDA Toolkit**[<sup>[2]</sup>](#footnotes) installed on your system. Other external dependencies such as `NVIDIA/thrust`, `NVIDIA/cub`, etc. are automatically fetched using `cmake`.
 
