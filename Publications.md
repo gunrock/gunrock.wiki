@@ -1,5 +1,7 @@
 # Publications
 
+Thomas Gibson, Muhammad Osama. **Graph analytics on AMD GPUs using Gunrock**. July 2024. [[Blog](https://rocm.blogs.amd.com/high-performance-computing/graphs/README.html)]
+
 Muhammad Osama, Serban D. Porumbescu, and John D. Owens. **Essentials of Parallel Graph Analytics**. In Proceedings of the 36th IEEE International Parallel and Distributed Processing Symposium Workshops, IPDPSW 2022, May 2022. [[DOI](http://dx.doi.org/10.1109/IPDPSW55747.2022.00061) | [http](https://escholarship.org/uc/item/2p19z28q)]
 
 Muhammad A. Awad, Saman Ashkiani, Serban D. Porumbescu, and John D. Owens. **Dynamic Graphs on the GPU**. In Proceedings of the 34th IEEE International Parallel and Distributed Processing Symposium, IPDPS 2020, pages 739&ndash;748, May 2020.
