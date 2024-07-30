@@ -77,5 +77,5 @@
 ## Continuous integration (CI)
 - [Ubuntu`-latest`](https://github.com/gunrock/gunrock/actions/workflows/ubuntu.yml)
 - [Windows`-latest`](https://github.com/gunrock/gunrock/actions/workflows/windows.yml)
-- Doxygen
+- [Doxygen](https://github.com/gunrock/gunrock/actions/workflows/pages.yml)
 - [Code Quality](https://github.com/gunrock/gunrock/actions/workflows/codeql-analysis.yml)
