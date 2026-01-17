@@ -11,21 +11,24 @@
 | Branch    | Purpose                                                                                                                            | Stability     |
 |-----------|------------------------------------------------------------------------------------------------------------------------------------|----------------|
 | `main`    | Default branch, ported from [gunrock/essentials](https://github.com/gunrock/essentials), serves as the official release branch.  | ![Active     ](https://img.shields.io/badge/v2.x.x-active-green) |
-| `develop` | Development feature branch, ported from [gunrock/essentials](https://github.com/gunrock/essentials).                             | ![Active     ](https://img.shields.io/badge/v2.x.x-active-green) |
-| `hip-develop` | Development feature branch with a working ROCm HIP port, ported from [gunrock/essentials](https://github.com/gunrock/essentials). | ![Active     ](https://img.shields.io/badge/v2.x.x-active-green) |
 | `master`  | Previous release branch for [gunrock/gunrock](https://github.com/gunrock/gunrock) version `1.x.x` interface, preserves all commit history.                             | ![deprecated](https://img.shields.io/badge/v1.x.x-deprecated-red) |
-| `dev`     | Previous development branch for [gunrock/gunrock](https://github.com/gunrock/gunrock). All changes now merged in `master`.                                             | ![deprecated](https://img.shields.io/badge/v1.x.x-deprecated-red) |
 
 ## Quick Start Guide
-Before building Gunrock make sure you have **CUDA Toolkit**[<sup>[2]</sup>](#footnotes) installed on your system. Other external dependencies such as `NVIDIA/thrust`, `NVIDIA/cub`, etc. are automatically fetched using `cmake`.
+Before building Gunrock make sure you have **CUDA Toolkit (NVIDIA)** or **ROCm/HIP (AMD)**[<sup>[2]</sup>](#footnotes) installed on your system. Other external dependencies such as `thrust`, `cub`, etc. are automatically fetched using `cmake`.
+
+> [!WARNING]
+> We're working on downloading other rocm dependencies automatically as well, for now you may have to also install rocprim-dev, rocthrust-dev, hipcub-dev, hiprand-dev, hipsparse-dev, rocrand and roctracer. All of them typically gets installed with ROCm.
 
 ```shell
 git clone https://github.com/gunrock/gunrock.git
 cd gunrock
 mkdir build && cd build
-cmake .. 
+# For [AMD] MI350 or MI355 (or adjust the CMAKE_HIP_ARCHITECTURES for your GPU)
+cmake -DCMAKE_BUILD_TYPE=Release -DESSENTIALS_AMD_BACKEND=ON -DESSENTIALS_NVIDIA_BACKEND=OFF -DCMAKE_HIP_ARCHITECTURES=gfx950 .. 
+# For [NVIDIA] H100 (or adjust the CMAKE_CUDA_ARCHITECTURES for your GPU)
+cmake -DCMAKE_BUILD_TYPE=Release -DESSENTIALS_AMD_BACKEND=OFF -DESSENTIALS_NVIDIA_BACKEND=ON -DCMAKE_CUDA_ARCHITECTURES=90 .. 
 make sssp # or for all algorithms, use: make -j$(nproc)
-bin/sssp ../datasets/chesapeake/chesapeake.mtx
+bin/sssp --market ../datasets/chesapeake/chesapeake.mtx
 ```
 
 ## Implementing Graph Algorithms
@@ -122,4 +125,4 @@ Gunrock is copyright The Regents of the University of California. The library, e
 
 ## Footnotes
 1. This repository has been moved from [gunrock/gunrock](https://github.com/gunrock/essentials) and the previous history is preserved with tags and under `master` branch. Read more about gunrock and essentials in our vision paper: [Essentials of Parallel Graph Analytics](https://escholarship.org/content/qt2p19z28q/qt2p19z28q_noSplash_38a658bccc817ba025517311a776840f.pdf).
-2. Recommended **CUDA v11.5.1 or higher** due to support for stream ordered memory allocators.
+2. Recommended **CUDA v12.4 or higher** and **ROCm 6.4 or higher**.
